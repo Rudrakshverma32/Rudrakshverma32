@@ -2,7 +2,7 @@
 
 # Hi, I'm Rudraksh 👋
 
-### Software Developer · Problem Solver · Builder of Local-First Tools
+### B.Tech Student · Problem Solver · Builder of Local-First Tools
 
 Building practical software with **Python**, **SQL**, **C**, **C++**, **HTML**, and **CSS** — focused on clean logic, core computer science, and privacy-first local applications.
 
